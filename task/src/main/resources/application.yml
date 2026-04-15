@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: task
+  datasource:
+    url: jdbc:postgresql://localhost:5432/recruitment_task
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+  liquibase:
+    enabled: true
+    change-log: classpath:db/changelog/db.changelog-master.yml
